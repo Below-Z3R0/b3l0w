@@ -1,0 +1,346 @@
+# Auditoría de paquetes — b3l0wz3r0-os
+
+Total: 316 explícitos
+
+## cachyos (20)
+
+- `cachyos-snapper-support` — 1189.00 B — CachyOS package that handles snapper configs.
+- `cachyos-wallpapers` — 154.38 MiB — Wallpapers for CachyOS
+- `cachyos-gaming-meta` — 119.00 B — Meta package for Gaming dependencies
+- `cachyos-hello` — 13.46 MiB — Welcome screen for CachyOS
+- `cachyos-iridescent-kde` — 7.03 MiB — CachyOS cachyos-iridescent-kde
+- `cachyos-packageinstaller` — 1894.67 KiB — Simple Software Application Package Installer for CachyOS which helps setting up
+- `cachyos-kernel-manager` — 1026.23 KiB — Simple kernel manager
+- `cachyos-plymouth-bootanimation` — 777.92 KiB — CachyOS Bootanimation (new)
+- `cachyos-micro-settings` — 291.26 KiB — CachyOS micro settings
+- `cachyos-plymouth-theme` — 225.51 KiB — CachyOS plymouth theme
+- `cachyos-settings` — 39.00 KiB — CachyOS - Settings
+- `cachyos-fish-config` — 16.72 KiB — Fish configuration of CachyOS
+- `cachyos-rate-mirrors` — 6.62 KiB — CachyOS - Rate mirrors service
+- `cachyos-hooks` — 5.94 KiB — CachyOS libalpm hooks
+- `cachyos-v3-mirrorlist` — 3.74 KiB — CachyOS repository mirrorlist
+- `cachyos-v4-mirrorlist` — 3.74 KiB — CachyOS repository mirrorlist
+- `cachyos-mirrorlist` — 3.64 KiB — CachyOS repository mirrorlist
+- `cachyos-zsh-config` — 3.55 KiB — Zsh configuration for CachyOS
+- `cachyos-keyring` — 2.43 KiB — CachyOS keyring
+- `cachyos-gaming-applications` — 0.00 B — Common Applications used for Gaming
+
+## desktop (12)
+
+- `kitty` — 77.08 MiB — A modern, hackable, featureful, OpenGL-based terminal emulator
+- `noctalia-git` — 39.79 MiB — A sleek, customizable desktop shell crafted for Wayland
+- `niri` — 24.19 MiB — A scrollable-tiling Wayland compositor
+- `dolphin` — 16.67 MiB — KDE File Manager
+- `konsole` — 10.83 MiB — KDE terminal emulator
+- `umbriel-git` — 5.63 MiB — A Wayland compositor designed for daily use, with scrolling, dwindle, and master
+- `sddm` — 5.33 MiB — QML based X11 and Wayland display manager
+- `kwalletmanager` — 2.81 MiB — Wallet management tool
+- `fastfetch` — 2.00 MiB — A feature-rich and performance oriented neofetch like system information tool
+- `swaync` — 857.28 KiB — A simple GTK based notification daemon for Sway
+- `wlr-randr` — 28.44 KiB — Utility to manage outputs of a Wayland compositor
+- `kwallet-pam` — 27.92 KiB — KWallet PAM integration
+
+## dev (13)
+
+- `code` — 768.09 MiB — The Open Source build of Visual Studio Code (vscode) editor
+- `go` — 226.54 MiB — Core compiler tools for the Go programming language
+- `docker` — 119.36 MiB — Pack, ship and run any application as a lightweight container
+- `cmake` — 101.00 MiB — A cross-platform open-source make system
+- `python` — 75.19 MiB — The Python programming language
+- `git` — 36.38 MiB — the fast distributed version control system
+- `docker-compose` — 29.14 MiB — Fast, isolated development environments using Docker
+- `shellcheck` — 24.19 MiB — Shell script analysis tool
+- `python-pip` — 16.69 MiB — The PyPA recommended tool for installing Python packages
+- `vim` — 6.70 MiB — Vi Improved, a highly configurable, improved version of the vi text editor
+- `ripgrep` — 3.57 MiB — A search tool that combines the usability of ag with the raw speed of grep
+- `ninja` — 475.09 KiB — Small build system with a focus on speed
+- `base-devel` — 0.00 B — Basic tools to build Arch Linux packages
+
+## fuentes (15)
+
+- `texlive-fontsextra` — 1835.22 MiB — TeX Live - Additional fonts
+- `noto-fonts-cjk` — 298.79 MiB — Google Noto CJK fonts
+- `ttf-meslo-nerd` — 202.32 MiB — Patched font Meslo LG from nerd fonts library
+- `texlive-fontsrecommended` — 148.98 MiB — TeX Live - Recommended fonts
+- `noto-fonts` — 106.82 MiB — Google Noto TTF fonts
+- `ttf-material-symbols-variable` — 31.67 MiB — Material Design icons by Google (Material Symbols - 4 axis variable)
+- `noto-fonts-emoji` — 10.24 MiB — Google Noto Color Emoji font
+- `ttf-dejavu` — 9.79 MiB — Font family based on the Bitstream Vera Fonts with a wider range of characters
+- `ttf-liberation` — 4.16 MiB — Font family which aims at metric compatibility with Arial, Times New Roman, and 
+- `ttf-opensans` — 2.88 MiB — Sans-serif typeface commissioned by Google
+- `ttf-carlito` — 2.61 MiB — Google's Carlito font
+- `ttf-bitstream-vera` — 570.63 KiB — Bitstream Vera fonts.
+- `awesome-terminal-fonts` — 377.35 KiB — fonts/icons for powerlines
+- `ttf-caladea` — 330.11 KiB — A serif font family metric-compatible with Cambria font family
+- `cantarell-fonts` — 193.33 KiB — Humanist sans serif font
+
+## gaming (15)
+
+- `proton-cachyos-native` — 1563.68 MiB — A compatibility tool for Steam Play based on Wine and additional components, exp
+- `linux-wallpaperengine-git` — 334.18 MiB — use steam's wallpaperengine on linux
+- `ryujinx` — 92.26 MiB — Experimental Nintendo Switch Emulator written in C#
+- `sunshine` — 54.36 MiB — Self-hosted game stream host for Moonlight
+- `cordial-git` — 40.00 MiB — Roblox's official Android build, run natively on Linux -- Cordial ships no Roblo
+- `obs-studio` — 26.80 MiB — Free, open source software for live streaming and recording
+- `millennium-bin` — 24.12 MiB — Open-source modding framework for creating and managing Steam Client themes and 
+- `steam` — 19.53 MiB — Valve's digital software delivery system
+- `mangohud` — 10.68 MiB — A Vulkan overlay layer for monitoring FPS, temperatures, CPU/GPU load and more.
+- `gamescope` — 5.04 MiB — SteamOS session compositing window manager
+- `vkbasalt` — 2.06 MiB — A Vulkan post-processing layer. Some of the effects are CAS, FXAA, SMAA, deband.
+- `lib32-vkbasalt` — 2.04 MiB — A Vulkan post-processing layer. Some of the effects are CAS, FXAA, SMAA, deband.
+- `protonup-qt` — 1936.83 KiB — Install and manage GE-Proton, Luxtorpeda & more for Steam, Lutris and Heroic
+- `gamemode` — 292.34 KiB — A daemon/lib combo that allows games to request a set of optimisations be tempor
+- `vksumi` — 159.37 KiB — Vulkan layer for in-game color grading on Linux (saturation, contrast, vibrance,
+
+## kernel/graficos (22)
+
+- `linux-cachyos-lts-headers` — 273.09 MiB — Headers and scripts for building modules for the Linux EEVDF + Cachy Sauce Kerne
+- `bedrock-on-linux-bin` — 166.20 MiB — Run Minecraft Bedrock for Windows on Linux with native Microsoft identity and mu
+- `linux-cachyos-headers` — 162.54 MiB — Headers and scripts for building modules for the Linux EEVDF + LTO + AutoFDO + P
+- `linux-cachyos-lts` — 162.09 MiB — The Linux EEVDF + Cachy Sauce Kernel by CachyOS with other patches and improveme
+- `linux-cachyos` — 149.82 MiB — The Linux EEVDF + LTO + AutoFDO + Propeller Cachy Sauce Kernel by CachyOS with o
+- `lib32-mesa` — 68.08 MiB — Open-source OpenGL drivers - 32-bit
+- `sof-firmware` — 55.07 MiB — Sound Open Firmware
+- `lib32-opencl-mesa` — 54.55 MiB — Open-source OpenCL drivers - 32-bit
+- `lib32-vulkan-intel` — 50.41 MiB — Open-source Vulkan driver for Intel GPUs - 32-bit
+- `opencl-mesa` — 50.01 MiB — Open-source OpenCL drivers
+- `vulkan-intel` — 48.43 MiB — Open-source Vulkan driver for Intel GPUs
+- `intel-media-driver` — 41.40 MiB — Intel Media Driver for VAAPI — Broadwell+ iGPUs
+- `vulkan-headers` — 41.07 MiB — Vulkan header files and API registry
+- `openvino-intel-gpu-plugin` — 38.35 MiB — Intel GPU plugin for OpenVINO
+- `intel-gpu-tools` — 34.99 MiB — Tools for development and testing of the Intel DRM driver
+- `vulkan-validation-layers` — 34.26 MiB — Vulkan Validation Layers
+- `intel-ucode` — 31.45 MiB — Microcode update files for Intel CPUs
+- `alsa-firmware` — 14.12 MiB — Firmware binaries for loader programs in alsa-tools and hotplug firmware loader
+- `syslinux` — 4.26 MiB — Collection of boot loaders that boot from FAT, ext2/3/4 and btrfs filesystems, f
+- `mesa-utils` — 781.32 KiB — Essential Mesa utilities
+- `intel-lpmd` — 382.35 KiB — Intel Low Power Mode Daemon
+- `linux-firmware` — 0.00 B — Firmware files for Linux - Default set
+
+## media (14)
+
+- `pipewire-alsa` — 1218.00 B — Low-latency audio/video router and processor - ALSA configuration
+- `kdenlive` — 95.33 MiB — A non-linear video editor for Linux using the MLT video framework
+- `vlc` — 42.16 MiB — Free and open source cross-platform multimedia player and framework
+- `obsidian` — 23.66 MiB — A powerful knowledge base that works on top of a local folder of plain text Mark
+- `alsa-utils` — 2.57 MiB — Advanced Linux Sound Architecture - Utilities
+- `wireplumber` — 1347.35 KiB — Session / policy manager implementation for PipeWire
+- `pipewire-pulse` — 562.07 KiB — Low-latency audio/video router and processor - PulseAudio replacement
+- `alsa-plugins` — 400.72 KiB — Additional ALSA plugins
+- `ffmpegthumbnailer` — 308.76 KiB — Lightweight video thumbnailer that can be used by file managers
+- `gst-plugin-pipewire` — 175.39 KiB — Multimedia graph framework - pipewire plugin
+- `ffmpegthumbs` — 102.33 KiB — FFmpeg-based thumbnail creator for video files
+- `mpvpaper` — 99.92 KiB — video wallpaper program for wlroots based wayland compositors
+- `vlc-cli` — 30.71 KiB — Free and open source cross-platform multimedia player and framework - command li
+- `vlc-plugins-all` — 0.00 B — Free and open source cross-platform multimedia player and framework - all plugin
+
+## otros (190)
+
+- `realtime-privileges` — 1001.00 B — Realtime privileges for users
+- `chromium` — 449.21 MiB — A web browser built for speed, simplicity, and security
+- `libreoffice-fresh` — 444.41 MiB — LibreOffice branch which contains new features and program enhancements
+- `firefox` — 301.88 MiB — Fast, Private & Safe Web Browser
+- `boost` — 151.17 MiB — Free peer-reviewed portable C++ source libraries (development headers)
+- `openvino` — 122.15 MiB — A toolkit for optimizing and deploying deep learning models
+- `texlive-latexextra` — 112.98 MiB — TeX Live - LaTeX additional packages
+- `containerd` — 89.26 MiB — An open and reliable container runtime
+- `docker-buildx` — 64.54 MiB — Docker CLI plugin for extended build capabilities with BuildKit
+- `bettercap` — 62.57 MiB — Swiss army knife for network attacks and monitoring
+- `perl` — 62.41 MiB — A highly capable, feature-rich programming language
+- `grub` — 43.16 MiB — GNU GRand Unified Bootloader (2)
+- `lsp-plugins-lv2` — 40.27 MiB — Collection of open-source plugins - LV2
+- `github-cli` — 40.10 MiB — The GitHub CLI
+- `hplip` — 39.88 MiB — Drivers for HP DeskJet, OfficeJet, Photosmart, Business Inkjet and some LaserJet
+- `char-white` — 37.07 MiB — Char-White Icons
+- `yt-dlp` — 31.72 MiB — A youtube-dl fork with additional features and fixes
+- `onnxruntime-cpu` — 25.68 MiB — Cross-platform, high performance scoring engine for ML models (CPU only)
+- `doxygen` — 25.06 MiB — Documentation system for C++, C, Java, IDL and PHP
+- `python-pyqt5` — 22.52 MiB — A set of Python bindings for the Qt5 toolkit
+- `tesseract-data-eng` — 22.38 MiB — Tesseract OCR data (eng)
+- `limine-snapper-sync` — 21.81 MiB — Integrates Limine boot entries with Snapper snapshots.
+- `calf` — 19.89 MiB — LV2 plug-in suite
+- `fwupd` — 19.37 MiB — Simple daemon to allow session software to update firmware
+- `luau` — 19.06 MiB — A fast, small, safe, gradually typed embeddable scripting language derived from 
+- `tesseract-data-spa` — 17.41 MiB — Tesseract OCR data (spa)
+- `easyeffects` — 17.22 MiB — Audio Effects for Pipewire applications
+- `limine-mkinitcpio-hook` — 16.00 MiB — Install kernels for the Limine bootloader.
+- `prismlauncher` — 14.08 MiB — Minecraft launcher with ability to manage multiple instances
+- `git-lfs` — 13.51 MiB — Git extension for versioning large files
+- `micro` — 13.10 MiB — Modern and intuitive terminal-based text editor
+- `cups` — 12.82 MiB — OpenPrinting CUPS - daemon package
+- `texinfo` — 12.78 MiB — GNU documentation system for on-line information and printed output
+- `vpl-gpu-rt` — 12.33 MiB — Intel VPL runtime implementation for Intel GPUs (Tiger Lake and newer)
+- `gwenview` — 11.96 MiB — A fast and easy to use image viewer
+- `python-reportlab` — 11.95 MiB — A proven industry-strength PDF generating solution
+- `starship` — 11.75 MiB — The cross-shell prompt for astronauts
+- `wpa_supplicant` — 10.21 MiB — A utility providing key negotiation for WPA wireless networks
+- `b3l0w-calamares` — 8.85 MiB — Instalador Calamares de b3l0wz3r0-os (fork de CachyOS, recompilado)
+- `android-tools` — 8.82 MiB — Android platform tools
+- `flatpak` — 8.69 MiB — Linux application sandboxing and distribution framework (formerly xdg-app)
+- `shelly` — 8.46 MiB — Shelly: A Modern Arch Package Manager
+- `sudo` — 8.14 MiB — Give certain users the ability to run some commands as root
+- `qalculate-gtk` — 8.12 MiB — GTK frontend for libqalculate
+- `paru` — 7.68 MiB — Feature packed AUR helper
+- `kdeconnect` — 7.61 MiB — Adds communication between KDE and your smartphone
+- `bind` — 7.53 MiB — A complete, highly portable implementation of the DNS protocol
+- `b3l0w-cli` — 7.29 MiB — CLI de administración de b3l0wz3r0-os
+- `partitionmanager` — 7.00 MiB — A KDE utility that allows you to manage disks, partitions, and file systems
+- `blueman` — 6.85 MiB — GTK+ Bluetooth Manager
+- `btrfs-progs` — 6.78 MiB — Btrfs filesystem utilities
+- `cachy-update` — 6.48 MiB — An interactive update notifier & applier that assists you with important pre / p
+- `fnm` — 6.46 MiB — Fast and simple Node.js version manager, built with Rust
+- `lvm2` — 6.20 MiB — Logical Volume Manager 2 utilities
+- `glances` — 5.94 MiB — CLI curses-based monitoring tool
+- `man-pages` — 5.68 MiB — Linux man pages
+- `meld` — 5.52 MiB — Compare files, directories and working copies
+- `e2fsprogs` — 5.39 MiB — Ext2/3/4 filesystem utilities
+- `ark` — 5.36 MiB — Archiving Tool
+- `xfsprogs` — 5.33 MiB — XFS filesystem utilities
+- `satty` — 5.31 MiB — Modern screenshot annotation tool, inspired by Swappy and Flameshot
+- `limine` — 5.26 MiB — An advanced, portable, multiprotocol bootloader
+- `qt6-wayland` — 5.25 MiB — Provides APIs for Wayland
+- `vesktop-bin` — 5.10 MiB — A cross platform electron-based desktop app aiming to give you a snappier Discor
+- `modemmanager` — 5.08 MiB — Mobile broadband modem management service
+- `xwayland-satellite` — 5.08 MiB — Xwayland outside your Wayland
+- `arch-audit` — 4.78 MiB — A utility like pkg-audit based on Arch Security Team data
+- `snapper` — 3.99 MiB — A tool for managing BTRFS and LVM snapshots
+- `hwinfo` — 3.95 MiB — Hardware detection tool from openSUSE
+- `cryptsetup` — 3.78 MiB — Userspace setup tool for transparent encryption of block devices using dm-crypt
+- `gst-plugins-bad` — 3.75 MiB — Multimedia graph framework - bad plugins
+- `chwd` — 3.56 MiB — CachyOS Hardware Detection Tool
+- `sg3_utils` — 3.41 MiB — Generic SCSI utilities
+- `libva-utils` — 3.29 MiB — Intel VA-API Media Applications and Scripts for libva
+- `poppler-glib` — 3.28 MiB — Poppler glib bindings
+- `libopenraw` — 3.12 MiB — Library for decoding RAW files
+- `duf` — 3.01 MiB — Disk Usage/Free Utility
+- `mda.lv2` — 2.90 MiB — A port of the MDA VST plugins to LV2
+- `nano` — 2.90 MiB — Pico editor clone with enhancements
+- `bluedevil` — 2.85 MiB — Integrate the Bluetooth technology within KDE workspace and applications
+- `ddcutil` — 2.65 MiB — Query and change Linux monitor settings using DDC/CI and USB.
+- `xorg-server-xvfb` — 2.52 MiB — Virtual framebuffer X server
+- `man-db` — 2.48 MiB — A utility for reading man pages
+- `chafa` — 2.28 MiB — Image-to-text converter supporting a wide range of symbols and palettes, transpa
+- `smartmontools` — 2.28 MiB — Control and monitor S.M.A.R.T. enabled ATA and SCSI Hard Drives
+- `plymouth` — 2.22 MiB — Graphical boot splash screen
+- `extra-cmake-modules` — 2.20 MiB — Extra modules and scripts for CMake
+- `adw-gtk-theme` — 2.11 MiB — Unofficial GTK 3 port of the libadwaita theme
+- `wl-screenrec` — 2.07 MiB — High performance hardware accelerated wlroots screen recorder
+- `libisoburn` — 2.01 MiB — Frontend for libraries libburn & libisofs
+- `btop` — 1737.27 KiB — A monitor of system resources, bpytop ported to C++
+- `btrfs-assistant` — 1668.18 KiB — An application for managing BTRFS subvolumes and Snapper snapshots
+- `inotify-tools` — 1638.28 KiB — a C library and a set of command-line programs for Linux providing a simple inte
+- `python-packaging` — 1616.27 KiB — Core utilities for Python packages
+- `filelight` — 1582.80 KiB — View disk usage information
+- `diffutils` — 1547.52 KiB — Utility programs used for creating patch files
+- `libgsf` — 1538.15 KiB — Extensible I/O abstraction library for dealing with structured file formats
+- `nfs-utils` — 1517.27 KiB — Support programs for Network File Systems
+- `arp-scan` — 1506.13 KiB — A tool that uses ARP to discover and fingerprint IP hosts on the local network
+- `python-unidecode` — 1456.73 KiB — ASCII transliterations of Unicode text
+- `python-jsonschema` — 1427.85 KiB — An implementation of JSON Schema validation for Python
+- `s-nail` — 1249.66 KiB — Environment for sending and receiving mail
+- `inetutils` — 1222.62 KiB — A collection of common network programs
+- `cups-filters` — 1220.82 KiB — OpenPrinting CUPS Filters
+- `pre-commit` — 1117.89 KiB — A framework for managing and maintaining multi-language pre-commit hooks
+- `pavucontrol` — 1081.68 KiB — PulseAudio Volume Control
+- `ethtool` — 1075.21 KiB — Utility for controlling network drivers and hardware
+- `mdadm` — 1047.55 KiB — A tool for managing/monitoring Linux md device arrays, also known as Software RA
+- `bash-completion` — 1018.78 KiB — Programmable completion for the bash shell
+- `squashfs-tools` — 1007.28 KiB — Tools for squashfs, a highly compressed read-only filesystem for Linux
+- `accountsservice` — 1004.70 KiB — D-Bus interface for user account query and manipulation
+- `jfsutils` — 1000.67 KiB — JFS filesystem utilities
+- `rsync` — 991.24 KiB — A fast and versatile file copying tool for remote and local files
+- `shelly-flatpak-backend` — 962.88 KiB — Optional native Flatpak backend for Shelly
+- `device-mapper` — 929.10 KiB — Device mapper userspace library and tools
+- `f2fs-tools` — 802.12 KiB — Tools for Flash-Friendly File System (F2FS)
+- `gammastep` — 801.88 KiB — Adjust the color temperature of your screen according to your surroundings.
+- `greetd` — 753.93 KiB — Generic greeter daemon
+- `tlp` — 730.22 KiB — Linux Advanced Power Management
+- `cpupower` — 634.48 KiB — Linux kernel tool to examine and tune power saving related features of your proc
+- `catdoc` — 614.57 KiB — A convertor for Microsoft Word, Excel, PowerPoint and RTF Files to text
+- `zip` — 599.38 KiB — Compressor/archiver for creating and modifying zipfiles
+- `unrar` — 577.19 KiB — The RAR uncompression program
+- `pkgfile` — 573.45 KiB — A tool to search for files in official repository packages
+- `gst-plugin-va` — 566.15 KiB — Multimedia graph framework - va plugin
+- `plocate` — 563.82 KiB — Alternative to locate, faster and compatible with mlocate's database.
+- `gst-plugins-ugly` — 561.01 KiB — Multimedia graph framework - ugly plugins
+- `ufw` — 528.09 KiB — Uncomplicated and easy to use CLI tool for managing a netfilter firewall
+- `hivex` — 506.12 KiB — System for extracting the contents of Windows Registry
+- `dosfstools` — 437.22 KiB — DOS filesystem utilities
+- `less` — 429.77 KiB — A terminal based program for viewing text files
+- `mtools` — 429.25 KiB — A collection of utilities to access MS-DOS disks
+- `pv` — 414.21 KiB — A terminal-based tool for monitoring the progress of data through a pipeline
+- `nilfs-utils` — 413.55 KiB — A log-structured file system supporting continuous snapshotting (userspace utils
+- `usbutils` — 405.05 KiB — A collection of USB tools to query connected USB devices
+- `exfatprogs` — 379.07 KiB — exFAT filesystem userspace utilities for the Linux Kernel exfat driver
+- `chntpw` — 366.33 KiB — Offline NT Password Editor - reset passwords in a Windows NT SAM user database f
+- `unzip` — 352.07 KiB — For extracting and viewing files in .zip archives
+- `dmraid` — 330.03 KiB — Device mapper RAID interface
+- `plymouth-kcm` — 324.62 KiB — KCM to manage the Plymouth (Boot) theme
+- `fsarchiver` — 299.36 KiB — Safe and flexible file-system backup and deployment tool
+- `qt5-websockets` — 295.04 KiB — Provides WebSocket communication compliant with RFC 6455
+- `usb_modeswitch` — 256.89 KiB — Activating switchable USB devices on Linux.
+- `efitools` — 255.08 KiB — Tools for manipulating UEFI secure boot platforms
+- `gst-libav` — 254.75 KiB — Multimedia graph framework - libav plugin
+- `archiso` — 235.71 KiB — Tools for creating Arch Linux live and install iso images
+- `mkinitcpio` — 218.99 KiB — Modular initramfs image creation utility
+- `dmidecode` — 208.19 KiB — Desktop Management Interface table related utilities
+- `nano-syntax-highlighting` — 203.64 KiB — Nano editor syntax highlighting enhancements
+- `bettercap-caplets` — 197.91 KiB — Bettercap scripts (caplets) and proxy modules
+- `cups-pdf` — 197.48 KiB — PDF printer for cups
+- `hdparm` — 194.38 KiB — A shell utility for manipulating Linux IDE drive/driver parameters
+- `xdotool` — 183.91 KiB — Command-line X11 automation tool
+- `xdg-user-dirs` — 177.42 KiB — Manage user directories like ~/Desktop and ~/Music
+- `ntfs-3g` — 175.28 KiB — NTFS FUSE driver
+- `pandoc-cli` — 168.34 KiB — Conversion between documentation formats
+- `kdegraphics-thumbnailers` — 162.62 KiB — Thumbnailers for various graphics file formats
+- `reflector` — 158.15 KiB — A Python 3 module and script to retrieve and filter the latest Pacman mirror lis
+- `power-profiles-daemon` — 154.13 KiB — Makes power profiles handling available over D-Bus
+- `python-defusedxml` — 147.65 KiB — XML bomb protection for Python stdlib modules
+- `xl2tpd` — 137.70 KiB — an open source implementation of the L2TP maintained by Xelerance Corporation
+- `pacman-contrib` — 137.32 KiB — Contributed scripts and tools for pacman systems
+- `wl-clipboard` — 112.63 KiB — Command-line copy/paste utilities for Wayland
+- `lsscsi` — 101.07 KiB — A tool that lists devices connected via SCSI and its transports
+- `logrotate` — 100.65 KiB — Rotates system logs automatically
+- `netctl` — 96.35 KiB — Profile based systemd network management
+- `sysfsutils` — 92.79 KiB — System Utilities Based on Sysfs
+- `efibootmgr` — 87.85 KiB — Linux user-space application to modify the EFI Boot Manager
+- `libdvdcss` — 58.93 KiB — Portable abstraction library for DVD decryption
+- `os-prober` — 57.70 KiB — Utility to detect other OSes on a set of drives
+- `earlyoom` — 53.48 KiB — Early OOM Daemon for Linux
+- `openbsd-netcat` — 51.00 KiB — TCP/IP swiss army knife. OpenBSD variant.
+- `qemu-desktop` — 48.44 KiB — A QEMU setup for desktop environments
+- `pass` — 46.59 KiB — Stores, retrieves, generates, and synchronizes passwords securely
+- `grim` — 45.97 KiB — Screenshot utility for Wayland
+- `xorg-xset` — 40.14 KiB — User preference utility for X
+- `slurp` — 38.55 KiB — Select a region in a Wayland compositor
+- `which` — 38.15 KiB — A utility to show the full path of commands
+- `xorg-xdpyinfo` — 37.34 KiB — Display information utility for X
+- `xclip` — 30.67 KiB — Command line interface to the X11 clipboard
+- `brightnessctl` — 28.38 KiB — Lightweight brightness control tool
+- `xorg-xsetroot` — 25.42 KiB — Classic X utility to set your root window background to a given pattern or color
+- `libmythes` — 24.35 KiB — a simple thesaurus
+- `xorg-xhost` — 23.79 KiB — Server access control program for X
+- `lsb-release` — 17.28 KiB — LSB version query program
+- `hwdetect` — 15.43 KiB — Hardware detection script with loading modules and mkinitcpio.conf
+- `tlp-rdw` — 15.13 KiB — Linux Advanced Power Management - Radio Device Wizard
+- `rebuild-detector` — 6.29 KiB — Detects which packages need to be rebuilt
+- `ufw-extras` — 2.74 KiB — Extra configuration files for UFW
+- `base` — 0.00 B — Minimal package set to define a basic Arch Linux installation
+
+## red (15)
+
+- `tailscale` — 51.75 MiB — A mesh VPN that makes it easy to connect your devices, wherever they are.
+- `nmap` — 26.90 MiB — Utility for network discovery and security auditing
+- `networkmanager` — 18.09 MiB — Network connection manager and user applications
+- `openssh` — 8.28 MiB — SSH protocol implementation for remote login, command execution and file transfe
+- `wget` — 5.76 MiB — Network utility to retrieve files from the web
+- `bluez-utils` — 4.22 MiB — Development and debugging utilities for the bluetooth protocol stack
+- `iwd` — 2.22 MiB — Internet Wireless Daemon
+- `bluez` — 2.01 MiB — Daemons for the bluetooth protocol stack
+- `networkmanager-openvpn` — 1519.86 KiB — NetworkManager VPN plugin for OpenVPN (with GUI)
+- `dnsmasq` — 1267.57 KiB — Lightweight, easy to configure DNS forwarder and DHCP server
+- `bluez-obex` — 671.54 KiB — Object Exchange daemon for sharing content
+- `network-manager-applet` — 622.64 KiB — Applet for managing network connections
+- `bluez-libs` — 328.99 KiB — Deprecated libraries for the bluetooth protocol stack
+- `nss-mdns` — 107.70 KiB — glibc plugin providing host name resolution via mDNS
+- `bluez-hid2hci` — 16.19 KiB — Put HID proxying bluetooth HCI's into HCI mode
